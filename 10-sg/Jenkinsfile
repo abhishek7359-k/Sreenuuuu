@@ -30,8 +30,8 @@ pipeline {
         }
         stage('Apply') {
             /* input {
-                message "Should we continue?"
-                ok "Yes, we should."
+                message "Shousefgbvhbld we continue?"
+                ok "Yes, we shsrrdould."
             } */
             steps {
                script{
@@ -93,7 +93,7 @@ pipeline {
             deleteDir()
         }
         failure { 
-            echo 'I will run when pipeline is failed'
+            echo 'I will run when pipefgline is failed'
         }
         success { 
             echo 'I will run when pipeline is success'
